@@ -1,0 +1,42 @@
+[
+  {
+    "id": "n1",
+    "title": "LangGraph 成为复杂 Agent 工作流的主流选择",
+    "url": "https://example.com/news/langgraph-workflows",
+    "published": "2026-03-01",
+    "summary": "相较纯链式 Agent，图结构在条件分支、循环与状态持久化上更清晰，适合研究助手与客服编排。",
+    "tags": ["Agent", "LangGraph", "工作流"]
+  },
+  {
+    "id": "n2",
+    "title": "Tool Calling 标准化：OpenAI 兼容接口普及",
+    "url": "https://example.com/news/tool-calling-standard",
+    "published": "2026-02-20",
+    "summary": "国内多数大模型兼容 tools / tool_calls 字段，工程侧可用同一套 Agent Loop 对接多家模型。",
+    "tags": ["Tool Calling", "API", "Agent"]
+  },
+  {
+    "id": "n3",
+    "title": "ReAct 之外：计划-执行与反思模式对比",
+    "url": "https://example.com/news/react-vs-plan-execute",
+    "published": "2026-02-10",
+    "summary": "简单任务 ReAct 足够；长任务更常见 Plan-and-Execute，并配合最大步数与人工确认防止失控。",
+    "tags": ["ReAct", "Agent", "规划"]
+  },
+  {
+    "id": "n4",
+    "title": "Agent Memory：短期上下文与长期记忆分层",
+    "url": "https://example.com/news/agent-memory",
+    "published": "2026-01-28",
+    "summary": "messages 负责本轮；向量库/键值存储负责跨会话。收藏夹与知识库是最常见的长期记忆落地。",
+    "tags": ["Memory", "RAG", "Agent"]
+  },
+  {
+    "id": "n5",
+    "title": "多智能体协作仍偏早期，单 Agent 工程价值更高",
+    "url": "https://example.com/news/single-agent-first",
+    "published": "2026-01-15",
+    "summary": "业界实践建议先做稳工具调用与状态管理；多 Agent 易引入协调与调试成本。",
+    "tags": ["多智能体", "工程", "实习"]
+  }
+]

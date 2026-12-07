@@ -1,0 +1,12 @@
+.venv
+__pycache__
+*.pyc
+.env
+.git
+chroma_db
+uploads/*
+!uploads/.gitkeep
+data/app.db
+data/favorites.json
+*.md
+!README.md

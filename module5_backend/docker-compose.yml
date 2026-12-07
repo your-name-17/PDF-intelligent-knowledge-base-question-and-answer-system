@@ -1,0 +1,23 @@
+# 一键启动：docker compose up --build
+# 数据卷把 SQLite / 上传文件 / 向量库留在宿主机，容器删了数据还在
+
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      DB_PATH: /app/data/app.db
+      EMBEDDING_PROVIDER: ${EMBEDDING_PROVIDER:-local}
+      REQUIRE_HUMAN_CONFIRM: "false"
+    volumes:
+      - ./data:/app/data
+      - ./uploads:/app/uploads
+      - ./chroma_db:/app/chroma_db
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

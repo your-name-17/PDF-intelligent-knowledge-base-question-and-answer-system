@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+chroma_db/
+uploads/*
+!uploads/.gitkeep
+data/app.db
+data/favorites.json
+*.egg-info/
+.pytest_cache/
